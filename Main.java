@@ -1,22 +1,19 @@
+import java.util.LinkedList;
+import java.util.Queue;
+
 public class Main {
     public Main() {
     }
-
     public static void main(String[] args) {
 
-        LinkedList liste = new LinkedList();
+        Queue<String> kuyruk=new LinkedList<>();
+        kuyruk.offer("fatih");
+        kuyruk.offer("emirhan");
+        kuyruk.offer("furkan");
 
-        liste.Ekle("1.müzik");
-        liste.Ekle("2.müzik");
-        liste.Ekle("3.müzik");
-
-        liste.geri();
-        liste.geri();
-        liste.geri();
-
-        liste.ileri();
-        liste.ileri();
-        liste.ileri();
+        System.out.println(kuyruk.peek()); //gösterir
+        System.out.println(kuyruk.poll()); //siler
+        System.out.println(kuyruk.peek());
     }
 }
 
