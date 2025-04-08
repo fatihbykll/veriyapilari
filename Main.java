@@ -1,26 +1,21 @@
-import java.util.LinkedList;
-import java.util.Queue;
+import java.util.Hashtable;
 
 public class Main {
     public Main() {
     }
     public static void main(String[] args) {
 
-        MyQueue<Integer> queue=new MyQueue<>();
+        Hashtable<Integer,String> ogrenciler =new Hashtable<>();
 
-        queue.offer(20);
-        queue.offer(35);
-        queue.offer(5);
-
-        System.out.println("ilk eleman:"+queue.peek());
-        System.out.println("ilk elemanı çıkar:"+queue.poll());
-
-        System.out.println("ilk eleman:"+queue.peek());
-
-        System.out.println("kuyruk boş mu"+queue.isEmpty());
-        System.out.println("kuyruk boyutu:"+queue.size);
+        ogrenciler.put(100,"Ali");
+        ogrenciler.put(101,"Zeynep");
+        ogrenciler.put(102,"Mehmet");
 
 
+        System.out.println("Tüm öğrenciler: "+ogrenciler);
+        System.out.println("102 numaralı öğrenci: "+ogrenciler.get(102));
+        System.out.println("102 numaralı öğrenci var mı: "+ogrenciler.containsKey(102));
+        ogrenciler.remove(102);
 
 
 
