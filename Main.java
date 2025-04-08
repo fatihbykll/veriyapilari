@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.Hashtable;
 
 public class Main {
@@ -5,11 +6,19 @@ public class Main {
     }
     public static void main(String[] args) {
 
-        Hashtable<String,String[]> sehirler=new Hashtable<>();
-        sehirler.put("Trabzon",new String[]{"OF","Arsin"});
-        sehirler.put("Ankara",new String[]{"Çankaya","Hayamana"});
+        Hashtable<String, ArrayList<String>> sehirler=new Hashtable<>();
 
-        String[] ilceler=sehirler.get("Trabzon");
+        ArrayList<String> ilceler=new ArrayList<>();
+        ilceler.add("OF");
+
+        sehirler.put("Trabzon",ilceler);
+
+        ArrayList<String> ilcelerList=sehirler.get("Trabzon");
+        for (String ilce:ilceler )
+        {
+            System.out.println(ilce);
+        }
+        sehirler.get("Trabzon").add("Sürmene");
         for (String ilce:ilceler )
         {
             System.out.println(ilce);
