@@ -5,19 +5,15 @@ public class Main {
     }
     public static void main(String[] args) {
 
-        Hashtable<Integer,String> ogrenciler =new Hashtable<>();
+        Hashtable<String,String[]> sehirler=new Hashtable<>();
+        sehirler.put("Trabzon",new String[]{"OF","Arsin"});
+        sehirler.put("Ankara",new String[]{"Çankaya","Hayamana"});
 
-        ogrenciler.put(100,"Ali");
-        ogrenciler.put(101,"Zeynep");
-        ogrenciler.put(102,"Mehmet");
-
-
-        System.out.println("Tüm öğrenciler: "+ogrenciler);
-        System.out.println("102 numaralı öğrenci: "+ogrenciler.get(102));
-        System.out.println("102 numaralı öğrenci var mı: "+ogrenciler.containsKey(102));
-        ogrenciler.remove(102);
-
-
+        String[] ilceler=sehirler.get("Trabzon");
+        for (String ilce:ilceler )
+        {
+            System.out.println(ilce);
+        }
 
     }
 }
