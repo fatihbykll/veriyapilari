@@ -18,12 +18,23 @@ public class Main {
         {
             System.out.println(ilce);
         }
+
         sehirler.get("Trabzon").add("Sürmene");
         for (String ilce:ilceler )
         {
             System.out.println(ilce);
         }
 
+        if (sehirler.containsKey("İstanbul"))
+        {
+            sehirler.get("İstanbul").add("Avcılar");
+        }else
+        {
+            ilceler=new ArrayList<>();
+            ilceler.add("Avcılar");
+            sehirler.put("İstanbul",ilceler);
+        }
+        
     }
 }
 
