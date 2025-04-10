@@ -1,40 +1,21 @@
 import java.util.ArrayList;
-import java.util.Hashtable;
+import java.util.HashMap;
+
 
 public class Main {
     public Main() {
     }
     public static void main(String[] args) {
 
-        Hashtable<String, ArrayList<String>> sehirler=new Hashtable<>();
+        FileManager manager=new FileManager();
 
-        ArrayList<String> ilceler=new ArrayList<>();
-        ilceler.add("OF");
+        int file1= manager.openFile("dosya.txt");
+        int file2= manager.openFile("rapor.docx");
 
-        sehirler.put("Trabzon",ilceler);
+        manager.listOpen();
+        manager.closeFile(file1);
+        manager.listOpen();
 
-        ArrayList<String> ilcelerList=sehirler.get("Trabzon");
-        for (String ilce:ilceler )
-        {
-            System.out.println(ilce);
-        }
-
-        sehirler.get("Trabzon").add("Sürmene");
-        for (String ilce:ilceler )
-        {
-            System.out.println(ilce);
-        }
-
-        if (sehirler.containsKey("İstanbul"))
-        {
-            sehirler.get("İstanbul").add("Avcılar");
-        }else
-        {
-            ilceler=new ArrayList<>();
-            ilceler.add("Avcılar");
-            sehirler.put("İstanbul",ilceler);
-        }
-        
     }
 }
 
