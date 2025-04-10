@@ -7,14 +7,12 @@ public class Main {
     }
     public static void main(String[] args) {
 
-        FileManager manager=new FileManager();
+        SimpleHashMap<Integer,String> map=new SimpleHashMap<>();
+        map.put(1,"Linux");
+        map.put(2,"Windows");
+        map.put(3,"MacOs");
 
-        int file1= manager.openFile("dosya.txt");
-        int file2= manager.openFile("rapor.docx");
-
-        manager.listOpen();
-        manager.closeFile(file1);
-        manager.listOpen();
+        System.out.println("2.id: "+map.get(2));
 
     }
 }
