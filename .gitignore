@@ -1,0 +1,6 @@
+.idea/
+out/
+*.class
+*.iml
+.env*
+.DS_Store
